@@ -22,11 +22,15 @@ Precipitation: 1307.43
 **Trend:**  
 Rainfall varies across the years but peaks around mid-year, showing seasonal patterns.
 
+![Rainfall Over Time](plots/rainfall_over_time.png)
+
 ---
 
 ## 2. Temperature vs Rainfall
 **Observation:**  
 Rainfall tends to increase when temperatures are slightly lower, showing a seasonal pattern.
+
+![Temperature vs Rainfall](plots/temperature_vs_rainfall.png)
 
 ---
 
@@ -37,11 +41,15 @@ Rainfall tends to increase when temperatures are slightly lower, showing a seaso
 **Importance:**  
 Helps plan agriculture and water resources.
 
+![Average Monthly Rainfall](plots/monthly_rainfall.png)
+
 ---
 
 ## 4. Rainfall vs Temperature
 **Correlation:** Slight negative correlation between rainfall and temperature.  
 **Outliers:** Some extreme rainfall events.
+
+![Rainfall vs Temperature](plots/rainfall_vs_temperature.png)
 
 ---
 
